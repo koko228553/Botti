@@ -73,9 +73,6 @@ jobs:
         with:
           gradle-version: '8.7'
 
-      - name: Set up Android SDK
-        uses: android-actions/setup-android@v3
-
       - name: Fetch Stockfish
         working-directory: ${{ steps.locate.outputs.project_dir }}
         run: bash fetch-stockfish.sh
